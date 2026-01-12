@@ -1,0 +1,123 @@
+/* header_______________________________________________ */
+.gnb>.main.act>a:before{color: #cb6aff;}
+
+/* main________________________________________________ */
+main .visions{
+  position: absolute;
+  top: 55%;
+  left: 32%;
+  color: #fff;
+  font-size: 35px;
+  font-family: 'SangjuGotgam';
+}
+.visions .vision-txt{
+  display: block;
+  color: #e87400;
+  position: absolute;
+  top: -140%;
+  left: 90px;
+}
+
+/* submenuBar__________________________________________ */
+.submenuBar{
+  width: 100%;
+  height: 60px;
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'SangjuGotgam';
+}
+.submenuBar a{
+  display: inline-block;
+  font-size: 18px;
+  margin: 0 50px;
+  padding: 20px 0;
+  transition: 0.35s;
+}
+.submenuBar .sub1-1{margin-left: 200px;}
+
+/* vision__________________________________________ */
+.vision{
+  width: 100%;
+  padding: 150px 0;
+  display: flex;
+  justify-content: center;
+}
+.vision-inner{
+  width: 1300px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 130px;
+}
+
+.slogan, .goal{
+  width: 100%;
+  height: 300px;
+  display: flex;
+}
+.goal{flex-direction: row-reverse;}
+.slogan img,
+.goal img{
+  display: inline-block;
+  width: 900px;
+  height: 100%;
+}
+.slogan.content,
+.goal.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 5px;
+}
+.vision-inner h2{
+  font-family: 'SangjuGotgam';
+  font-size: 50px;
+  color: #e4e4e4;
+  text-transform: capitalize;
+}
+.vision-inner h3{
+  font-family: 'SangjuGotgam';
+  font-size: 30px;
+  color: #920783;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #920783;
+}
+.slogan.content p,
+.goal.content p{
+  font-size: 20px;
+  font-weight: 600;
+}
+.goal.content p span{
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.value{
+  width: 100%;
+}
+.value .value.content{margin-bottom: 50px;}
+.value-innner img{
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 30px;
+  transition: 0.5s;
+}
+.value-innner .values{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 100px;
+}
+.value-innner:last-of-type .values{margin-bottom: 0;}
+.values h4{
+  font-size: 23px;
+  font-weight: 600;
+}
+.values .value-des{
+  font-size: 18px;
+  font-weight: 500;
+}

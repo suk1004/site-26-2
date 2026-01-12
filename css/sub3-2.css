@@ -1,0 +1,100 @@
+/* main */
+.su3 ul li.vanTop:first-child{background-image: url(../image/service/van/van-topimg01.jpg);}
+.su3 ul li.vanTop:last-child{background-image: url(../image/service/van/van-topimg02.jpg);}
+
+/* van */
+.van{
+  width: 100%;
+  padding: 150px 0;
+  display: flex;
+  justify-content: center;
+}
+.van-inner{
+  width: 1300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.van-top h2{
+  display: inline-block;
+  font-family: 'SangjuGotgam';
+  font-size: 35px;
+  color: #920783;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #920783;
+}
+.van-top{margin-bottom: 30px;}
+.van-top p{
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.628;
+  margin-bottom: 70px;
+}
+.van-top p span{
+  color: #920783;
+  font-weight: 600;
+}
+.van-bottom{width: 80%;}
+.van-boxs{
+  display: flex;
+  flex-direction: column;
+  row-gap: 100px;
+}
+.van-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.van-box-inner{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.van-box-inner h3{
+  color: #e87400;
+  font-size: 30px;
+  font-weight: 700;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e87400;
+  margin-bottom: 50px;
+  position: relative;
+}
+.van-box-inner .products{
+  width: 100%;
+  display: flex;
+  column-gap: 50px;
+}
+
+.product{
+  width: 280px;
+  height: 380px;
+  background-color: #ecf0f3;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.product img{
+  display: block;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  margin-top: -20px;
+}
+
+.van-box-inner-content{
+  text-align: center;
+  font-size: 17px;
+}
+.van-box-inner-content h4{
+  font-size: 19px;
+  color: #0eb1c7;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.van-box-inner-content p{
+  line-height: 1.5;
+}

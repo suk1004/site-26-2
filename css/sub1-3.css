@@ -1,0 +1,43 @@
+/* main________________________________________________ */
+main .location{
+  position: absolute;
+  top: 48%;
+  left: 40%;
+  color: #fff;
+  font-size: 35px;
+  font-family: 'SangjuGotgam';
+}
+.location span{color: #00e1ff;}
+
+/* visit________________________________________________ */
+.visit{
+  width: 100%;
+  padding: 150px 0;
+  display: flex;
+  justify-content: center;
+}
+.visit .visit-inner{
+  width: 1300px;
+  display: flex;
+}
+.map-content{
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 100px;
+}
+.map-content h2{
+  display: inline-block;
+  font-family: 'SangjuGotgam';
+  font-size: 35px;
+  color: #e87400;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #e87400;
+  margin-bottom: 20px;
+}
+.map-des p{
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.5;
+}

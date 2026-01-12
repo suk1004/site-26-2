@@ -1,0 +1,124 @@
+/* main */
+.event.top-bg{background-color: rgba(0,0,0,0.6);}
+.sub4 img{object-fit: cover;}
+
+.event-text{
+  position: absolute;
+  top: 48%;
+  left: 38%;
+  color: #fff;
+  font-size: 35px;
+  font-family: 'SangjuGotgam';
+  text-align: center;
+  line-height: 1.4;
+}
+.event-text span{
+  color: #e87400;
+}
+
+/* eve-promo */
+.eve-promo{
+  width: 100%;
+  padding: 150px 0;
+  display: flex;
+  justify-content: center;
+}
+.eve-promo-inner{
+  width: 1300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.eve-promo-inner h2{
+  display: inline-block;
+  font-family: 'SangjuGotgam';
+  font-size: 35px;
+  color: #920783;
+  padding-bottom: 10px;
+  margin-bottom: 60px;
+  border-bottom: 2px solid #920783;
+}
+.eve-promo-01,
+.eve-promo-02{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.eve-promo-01{margin-bottom: 130px;}
+.eve-start-box ul,
+.eve-end-box ul{
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-between;
+  column-gap: 30px;
+  row-gap: 50px;
+}
+.eve-start-box ul li,
+.eve-end-box ul li{
+  width: 400px;
+  height: 350px;
+  box-shadow:0px 0px 7px #999;
+  border-radius: 20px;
+  overflow: hidden;
+  display: none;
+  transition: 0.5s;
+}
+.eve-start-box ul li:hover,
+.eve-end-box ul li:hover{transform: scale(0.9);}
+.thums img{
+  display: block;
+  width: 100%;
+  height: 285px;
+}
+.eve-start-all li:nth-child(2) .thums img{
+  border-bottom: 0.1px solid rgba(0,0,0,0.1);
+}
+.eve-end-all li:nth-child(2) .thums img{
+  border-bottom: 0.1px solid rgba(0,0,0,0.1);
+}
+.desc{
+  width: 100%;
+  height: 19%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.desc a{
+  display: block;
+  font-size: 19px;
+  font-weight: 500;
+  text-align: center;
+}
+.eve-promo-01 .start-load-more,
+.eve-promo-02 .end-load-more{
+  display: block;
+  width: 160px;
+  height: 55px;
+  font-size: 22px;
+  text-align: center;
+  margin: 40px auto 0;
+  border: 1px solid rgba(0,0,0,0.7);
+  transition: 0.35s;
+}
+.eve-promo-01 .start-load-more span,
+.eve-promo-02 .end-load-more span{
+  display: inline-block;
+  font-size: 35px;
+  color: rgba(0,0,0,0.7);
+  transform: translateY(12px);
+  margin-left: 33px;
+  margin-right: -7px;
+}
+.eve-promo-01 .start-load-more:hover,
+.eve-promo-02 .end-load-more:hover{
+  background-color: #e87400;
+  border-color: #e87400;
+  color: #fff;
+}
+.eve-promo-01 .start-load-more:hover span,
+.eve-promo-02 .end-load-more:hover span{
+  color: #fff;
+}

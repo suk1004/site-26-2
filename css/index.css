@@ -1,0 +1,683 @@
+/* Main_________________________________________________ */
+/* visual */
+.visualSection{
+  position: relative;
+}
+#mainVideo {
+  width: 100%;
+  height: 800px;
+  border: none;
+}
+.blackBg{
+  position: absolute;
+  top:0;
+  left:0;
+  width: 100%;
+  height: 800px;
+  background-color: rgba(0,0,0,0.3);
+}
+/* visualContent */
+.visualContent{
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.scroll{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  left: 7%;
+  bottom: 55px;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+.scroll span{
+  font-size: 20px;
+  font-family: "Titillium Web", sans-serif;
+  color:#fff;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.scroll .line{
+  width: 7px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: #fff;
+  margin-left: 5px;
+  position: relative;
+}
+.scroll .line:before{
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  background-color: rgba(0,0,0,0.8);
+  border-radius: 7px;
+  animation: scroll-down-ani 1.5s linear infinite alternate;
+}
+.play-toggle{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  bottom: 50px;
+  right: 135px;
+  color: #fff;
+  font-size: 35px;
+  z-index: 1;
+}
+.play-toggle .fa-solid{
+  display: block;
+  font-size: 50px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#btnPlay{display:none;}
+.more-video{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 350px;
+  background-color: #000;
+  display: none;
+}
+.more-video.ac{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.more-video .video-txt{
+  font-family: 'SangjuGotgam';
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  position: absolute;
+  top: 20px;
+  transform: translateX(-800px);
+}
+.more-video ul{
+  display: flex;
+  width: 1300px;
+  height: 70%;
+  overflow: hidden;
+}
+.more-video ul li{
+  margin-right: 45px;
+  height: 100%;
+}
+.more-video ul li:hover img{
+  opacity: 0.8;
+}
+.more-video ul li img {
+  display: block;
+  width: 400px;
+  height: 100%;
+}
+.more-video .video-btn{
+  font-size: 30px;
+  width: 100%;
+  color: rgba(225,225,225,0.9);
+}
+.video-btn .video-leftBtn{
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+}
+.video-btn .video-rightBtn{
+  position: absolute;
+  top: 50%;
+  left: 87%;
+  transform: translateY(-50%);
+}
+.video-txt:hover,
+.video-leftBtn:hover,
+.video-rightBtn:hover,
+#video-close:hover{opacity: 0.5;}
+.video-btn .video-leftBtn .fa-solid{
+  transform: rotate(180deg);
+}
+.video-btn .video-rightBtn .fa-solid{
+  transform: translateX(93%);
+}
+#video-close{
+  display: block;
+  font-size: 25px;
+  color: rgba(225,225,225,0.9);
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* Section_________________________________________________ */
+
+/* s1 티머니플랫폼 */
+#s1{
+width: 100%;
+height: 1000px;
+padding: 350px 0 300px 0;
+margin: 0 auto;
+overflow: hidden;
+position: relative;
+}
+.taxi {
+  position: absolute;
+  bottom: 0; 
+  right: -300px;  
+  width: 180px;  
+  animation: taxi-drive 12s linear infinite;
+}
+.taxi img {
+  display: block;
+  width: 100%;
+  height: 140px;
+}
+@keyframes taxi-drive {
+  0% {right: -300px;}
+  100% {right: 110%;}
+}
+.changeSlider{
+  width: 1300px;
+  height: 450px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+.changeSlider .change-slide1,
+.changeSlider .change-slide2{
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0 auto;
+}
+.changeSlider .change-slide2{
+  left: 1350px;
+}
+.change-slide-inner{
+  position: absolute;
+  width: 1300px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  column-gap: 45px;
+}
+
+.change-slide1 .change-slide-inner{flex-direction: row-reverse;}
+
+.platformImg>img{
+  display: block;
+  width: 650px;
+  height: 100%;
+}
+.platformImg .char{
+  position: absolute;
+  bottom: 0;
+  right: 46%;
+  display: block;
+  width: 190px;
+  height: 185px;
+}
+.platformImg .char.char1{
+  right: 0;
+}
+.des{
+  width: 500px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 53px;
+}
+.des h2{
+  font-family: 'SangjuGotgam';
+  font-size: 37px;
+  color: #920783;
+  padding: 10px 0 20px 0;
+  border-bottom: 3px solid #920783;
+}
+.des h3{
+  font-size: 25px;
+  font-weight: 500;
+}
+.des p{
+  font-size: 19px;
+  line-height: 1.682;
+}
+.des p span{
+  color: #e87400;
+  font-weight: 600;
+}
+.des .more-btn{
+  display: block;
+  width: 140px;
+  height: 50px;
+  line-height: 50px;
+  border: 1px solid rgba(0,0,0,0.6);
+  font-size: 22px;
+  font-family: "Titillium Web", sans-serif;
+  letter-spacing: 1px;
+  color: rgba(0,0,0,0.8);
+  font-weight: 500;
+  padding: 0 18px;
+  transition: 0.35s;
+}
+.des .more-btn .material-symbols-outlined{
+  display: inline-block;
+  color: rgba(0,0,0,0.7);
+  transform: translate(33px, 4px);
+  font-size: 22px;
+}
+.des .more-btn:hover{
+  background-color: #920783;
+  border-color: #920783;
+  color: #fff;
+  font-weight: 600;
+}
+.des .more-btn:hover .material-symbols-outlined{
+  color: #fff;
+}
+.changeSlider .sideBtn{
+  font-size: 40px;
+  color: rgba(0,0,0,0.8);
+  position: absolute;
+  top: 50%;
+}
+.change-slide1 .sideBtn.right{left: 97%;}
+.change-slide2 .sideBtn.left{
+  transform: rotate(180deg);
+}
+.change-slide1 .sideBtn.right:hover,
+.change-slide2 .sideBtn.left:hover{opacity: 0.5;}
+
+/* s2 지속가능경영 */
+#s2{
+  padding: 0;
+  width: 100%;
+  height: 650px;
+  background-color: rgba(0,0,0,0.98);
+  overflow: hidden;
+}
+#s2 ul{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+  margin: 0 auto
+}
+#s2 ul li{
+  width: 50%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+} 
+#s2 ul li img{
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s ease-in-out;
+}
+#s2 ul li:hover img{transform: scale(1.1);}
+#s2 ul li .bg{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#s2 ul li .content{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+#s2 ul li:hover .bg{ background-color: rgba(0,0,0,0.5);}
+#s2 ul li .content2{border-left: 1px solid  rgba(225,225,225,0.3);}
+#s2 ul li .content h4{
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-shadow: 0 0 4px #000;
+}
+#s2 ul li .content h5{
+  font-size: 25px;
+  color: #00e1ff;
+  margin-bottom: 30px; 
+  text-shadow: 0 0 4px #000;
+}
+#s2 ul li .content p{
+  line-height: 1.4;
+  color: rgba(225,225,225,0.98);
+  text-shadow: 0 0 4px #000;
+  margin-bottom: 65px;
+  font-size: 20px;
+}
+#s2 ul li .content .read-btn{
+  display: block;
+  width: 140px;
+  height: 50px;
+  line-height: 50px;
+  border: 1px solid rgba(225,225,225,0.9);
+  font-size: 21px;
+  font-family: "Titillium Web", sans-serif;
+  letter-spacing: 1px;
+  text-shadow: 0 0 4px #000;
+  box-shadow: 0 0 4px #000;
+  color: #fff;
+  font-weight: 200;
+  padding: 0 18px;
+  transition: 0.35s;
+}
+#s2 ul li .content .read-btn:hover{
+  background-color: #e87400;
+  border-color: #e48628;
+  font-weight: 600;
+  text-shadow: none;
+  box-shadow: none;
+}
+#s2 ul li .green-more-btn{
+  position: absolute;
+  top: 30px;
+  right: 35px;
+  color: rgba(225,225,225,0.91);
+  display: block;
+  width: 190px;
+  height: 38px;
+  line-height: 36px;
+  font-size: 18px;
+  font-family: "Titillium Web", sans-serif;
+  letter-spacing: 1px;
+  font-weight: 500;
+  padding: 0 13px;
+}
+.green-more-btn .material-symbols-outlined{
+  display: inline-block;
+  color: rgba(225,225,225,0.91);
+  transform: translate(25px, 3px);
+  font-size: 22px;
+}
+.green-more-btn span:first-of-type{font-family: 'Suit';}
+
+/* s3 이벤트 */
+#s3{
+  width: 100%;
+  height: 2400px;
+  padding: 150px 0 0 0;
+  position: relative;
+  overflow: hidden;
+}
+.leaves{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+.leaf img{
+  display: block;
+  position: absolute;
+  top: -100px;
+  width: 50px;
+  height: 50px;
+  animation: leaf-ani 10s linear infinite;
+  opacity: 0.8;
+}
+.leaf:nth-child(1) img{left: 10%; animation-delay: 0s; animation-duration: 9s;}
+.leaf:nth-child(2) img{left: 30%; animation-delay: 2s; animation-duration: 11s;}
+.leaf:nth-child(3) img{left: 50%; animation-delay: 4s; animation-duration: 10s;}
+.leaf:nth-child(4) img{left: 70%; animation-delay: 1s; animation-duration: 12s;}
+.leaf:nth-child(5) img{left: 85%; animation-delay: 3s; animation-duration: 9s;}
+.leaf:nth-child(6) img{left: 95%; animation-delay: 5s; animation-duration: 13s;}
+
+.eventSection{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.event-top{
+  width: 1300px;
+  display: flex;
+  justify-content: space-between;
+}
+.event-top h2{
+  font-family: 'SangjuGotgam';
+  font-size: 37px;
+  color: #920783;
+  margin-bottom: 100px;
+  transition: 0.35s;
+}
+.event-top h2 span{color: #e87400;}
+.event-more-btn{
+  display: block;
+  width: 120px;
+  height: 38px;
+  line-height: 36px;
+  font-size: 23px;
+  font-family: "Titillium Web", sans-serif;
+  letter-spacing: 1px;
+  font-weight: 500;
+  padding: 0 13px;
+  transition: 0.35s;
+}
+.event-more-btn .material-symbols-outlined{
+  display: inline-block;
+  color: rgba(0,0,0,0.7);
+  transform: translate(30px, 3px);
+  font-size: 20px;
+}
+.eventSection ul{
+  width: 1300px;
+  height: 2000px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.eventSection ul li{
+  width: 50%;
+  height: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+}
+.eventSection .event1{
+  top: 0;
+  left: 0;
+}
+.eventSection .event2{
+  top: 0;
+  left: 50%;
+}
+.eventSection .event2 img{
+  border: 0.1px solid rgba(0,0,0,0.1);
+}
+.eventSection .event3{
+  top: 50%;
+  left: 0;
+}
+.eventSection .event4{
+  top: 50%;
+  left: 50%;
+}
+.eventSection ul li img{
+  display: block;
+  width: 500px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+.eventSection ul li .event-des{
+  width: 500px;
+  height: 280px;
+  text-align: left;
+  padding: 20px 0;
+  background-color: #e9e9e9;
+  border-radius: 0 0 10px 10px;
+}
+.eventSection ul li:hover .event-des{
+  background-color: #f3f3f3;
+}
+.event-des h4{
+  text-align: center;
+  font-size: 25px;
+  font-weight: 600;
+  margin: 18px;
+}
+.event-des p{
+  font-size: 18px;
+  padding-left: 37px;
+}
+.event1 p{padding-left: 60px;}
+.event2 p{padding-left: 23px;}
+
+.event-des p span{
+  display: inline-block;
+  width: 65px;
+  height: 35px;
+  line-height: 35px;
+  text-align: center;
+  font-weight: 500;
+  border-radius: 20px;
+  color: #fff;
+  margin: 8px 13px 8px 0;
+}
+.event-des .pur-circle{background-color: #920783;}
+.event-des .ora-circle{background-color: #e87400;}
+.event-des a{
+  display: block;
+  width: 270px;
+  height: 50px;
+  text-align: center;
+  font-weight: 500;
+  margin: 0 auto;
+  font-size: 20px;
+  margin-top: 25px;
+}
+.event-des a:hover{transform: translateY(-3px);}
+.event-des a .material-symbols-outlined{
+  transform: translate(15px, 5px);
+}
+.event1 a,
+.event4 a{
+  color: #e87400;
+  font-weight: 600;
+}
+.event2 a,
+.event3 a{
+  color: #920783;
+  font-weight: 600;
+}
+
+/* s4 채용 */
+#s4{
+  width: 100%;
+  height: 750px;
+  padding: 0;
+  background-color: rgba(0,0,0,0.98);
+}
+.recruitSection{
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  border: 1px solid #000;
+  position: relative;
+}
+.recruitSection img{
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.recruitSection .recruit-bg{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.recruitSection .recruit-des{
+  width: 1300px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+}
+.recruit-des h2{
+  position: absolute;
+  right: 70px;
+  font-family: 'SangjuGotgam';
+  font-size: 37px;
+  padding: 110px 0;
+  transition: 0.35s;
+}
+.recruit-des h2 span:nth-of-type(1){
+  display: block;
+  color: #00e1ff;
+  margin-bottom: 15px;
+}
+.recruit-des h2 span:nth-of-type(2){color: #cb6aff;}
+.recruit-des h2 span:nth-of-type(3){color: #e87400;}
+.recruit-des p{
+  font-size: 21px;
+  position: absolute;
+  top: 65%;
+  left: 70px;
+  line-height: 1.628;
+  transition: 0.35s;
+}
+.recruit-des a{
+  display: block;
+  position: absolute;
+  top: 80%;
+  left: 70px;
+  width: 220px;
+  height: 50px;
+  line-height: 50px;
+  text-indent: 17px;
+  font-size: 18px;
+  border: 1px solid rgba(225,225,225,0.9);
+  transition: 0.3s;
+}
+.recruit-des .material-symbols-outlined{
+  display: inline-block;
+  transform: translate(5px, 2px);
+  font-size: 18px;
+}
+.recruit-des a:hover{
+  background-color: #920783;
+  border-color: #920783;
+  font-weight: 500;
+}
+

@@ -1,0 +1,160 @@
+.mobiletmoney{
+  position: absolute;
+  top: 48%;
+  left: 35%;
+  color: #fff;
+  font-size: 35px;
+  font-family: 'SangjuGotgam';
+  text-align: center;
+  line-height: 1.4;
+}
+.mobiletmoney span{color: #00e1ff;}
+
+.mbt{
+  width: 100%;
+  padding: 150px 0;
+  display: flex;
+  justify-content: center;
+}
+.mbt-inner{
+  width: 1300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.mbt-top h2{
+  display: inline-block;
+  font-family: 'SangjuGotgam';
+  font-size: 35px;
+  color: #920783;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #920783;
+}
+.mbt-top p{
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.628;
+  margin-bottom: 70px;
+}
+.mbt-top p span{
+  color: #920783;
+  font-weight: 600;
+}
+
+.mbt-middle{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.mbt-middle-inner .mbt-box-top{
+  display: flex;
+  column-gap: 150px;
+}
+.mbt-middle-inner{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 50px;
+}
+.mbt-box{
+  width: 430px;
+  height: 450px;
+  background-color: #ecf0f3;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mbt-box-inner{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 30px;
+}
+.mbt-box-inner h3{
+  color: #e87400;
+  font-family: 'SangjuGotgam';
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.mbt-box-inner img{
+  display: block;
+  width: 230px;
+  height: 230px;
+}
+.mbt-box-inner p{
+  font-size: 18px;
+}
+
+.mbt-bottom{
+  width: 100%;
+  height: 350px;
+  background-color: rgba(0,0,0,0.98);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.mbt-bottom-inner{ 
+  width: 1300px;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.mbt-bottom-inner img{
+  display: block;
+  width: 300px;
+  height: 230px;
+  transition: 0.5s;
+  animation: cha-ani 1.5s linear infinite alternate;
+}
+
+.mbt-bottom-middle{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mbt-bottom-middle h2{
+  font-family: 'SangjuGotgam';
+  color: #fff;
+  font-size: 30px;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.mbt-bottom-middle h2 span:first-of-type{
+  color: #00e1ff;
+  font-size: 25px;
+}
+.mbt-bottom-middle h2 span:last-of-type{color: #e87400;}
+.mbt-bottom-middle a{
+  display: block;
+  color: #fff;
+  width: 247px;
+  height: 50px;
+  line-height: 50px;
+  text-indent: 17px;
+  font-size: 18px;
+  border: 1px solid rgba(225,225,225,0.9);
+  transition: 0.35s;
+}
+.mbt-bottom-middle .material-symbols-outlined{
+  display: inline-block;
+  transform: translate(9px, 3px);
+  font-size: 18px;
+}
+.mbt-bottom-middle a:hover{
+  background-color: #920783;
+  border-color: #920783;
+  font-weight: 500;
+}
+

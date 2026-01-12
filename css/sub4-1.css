@@ -1,0 +1,133 @@
+/* main */
+.sub4{
+  width: 100%;
+  height: 450px;
+}
+.promotion.top-bg{background-color: rgba(0,0,0,0.5);}
+
+.newsroom{
+  position: absolute;
+  top: 48%;
+  left: 35%;
+  color: #fff;
+  font-size: 35px;
+  font-family: 'SangjuGotgam';
+  text-align: center;
+  line-height: 1.4;
+}
+.newsroom span{
+  color: #00e1ff;
+}
+
+/* news */
+.news{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.news-inner{
+  padding: 150px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.news-inner-box{
+  width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.news-box-all{
+  width: 80%;
+  height: 716px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.news-box1{
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.news-box2{
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 1100px;
+}
+.news-box1-all .top-txt,
+.news-box2-all .top-txt{
+  font-size: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.3);
+}
+.top-txt span{
+  color: #920783;
+  font-weight: 600;
+  font-size: 23px;
+  display: inline-block;
+}
+.news-box1-all li,
+.news-box2-all li{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 35px 35px;
+  border-bottom: 1px solid rgba(0,0,0,0.3);
+  transition: 0.35s;
+}
+
+.news-box1-all li:hover .date,
+.news-box1-all li:hover a{
+  color: #920783;
+}
+.news-box2-all li:hover .date,
+.news-box2-all li:hover a{
+  color: #920783;
+}
+.news-box1-all li .date,
+.news-box2-all li .date{
+  text-align: center;
+  font-size: 20px;
+  font-family: 'SangjuGotgam';
+  color: rgba(0,0,0,0.7);
+  letter-spacing: -1px;
+  margin-right: 80px;
+}
+.date p:first-child{margin-bottom: 10px;}
+.date p:last-child{font-size: 30px;}
+.news-box1-all li a,
+.news-box2-all li a{
+  display: inline-block;
+  font-size: 19px;
+
+}
+.news-box1-all li b,
+.news-box2-all li b{
+  font-weight: 600;
+}
+.news-inner-btn a{
+  display: inline-block;
+  font-size: 19px;
+}
+.news-inner-btn .fa-play{color: rgba(0,0,0,0.7);}
+.news-inner-btn a:first-child .fa-play{
+  display: inline-block;
+  transform: rotate(180deg);
+  margin-right: 15px;
+}
+.news-inner-btn a:last-child .fa-play{
+  display: inline-block;
+  margin-left: 15px;
+}
+.n-btn-left:hover,
+.n-btn-right:hover{opacity: 0.7;}
+
+.news-inner-btn a.bold {
+  font-weight: 600;
+}

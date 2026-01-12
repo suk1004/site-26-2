@@ -1,0 +1,139 @@
+/* top_________________________________________________ */
+.top{
+  width: 100%;
+  height: 380px;
+  background-color: #920783;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.top a{
+  display: block;
+  flex: 1;
+  padding-top: 80px;
+}
+.top a img{
+  display: block;
+  width: 200px;
+  height: 50px;
+}
+.top ul{
+  width: 100%;
+  flex: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(225,225,225,0.7);
+  font-family: 'SangjuGotgam';
+}
+.top ul li{
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 100px;
+}
+.top ul li span{
+  display: block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  border: 1.5px solid rgba(225,225,225,0.7);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.top ul li:nth-child(3){color: #fff;}
+
+/* content _________________________________________________ */
+.content{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.content h2{
+  font-family: 'SangjuGotgam';
+  font-size: 30px;
+}
+.member-id h2 {
+  color: #920783;
+  margin: 90px 0 50px 0;
+}
+.member-id{
+  height: 550px;
+  margin: 0 auto;
+}
+.content :is(input[type=text],input[type=password]){
+  display: block;
+  width: 400px;
+  height: 60px;
+  border: none;
+  outline: none;
+  text-indent: 20px;
+}
+.content input[type=text]{
+  border: 1px solid rgba(0,0,0,0.4);
+  border-radius: 10px 10px 0 0;
+}
+.content input[type=password]{
+  border: 1px solid rgba(0,0,0,0.4);
+  border-top: none;
+}
+.content :is(input[type=text],input[type=password]):focus::placeholder{
+  opacity: 0;
+}
+.member-id input:nth-of-type(3){
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 30px;
+}
+.member-id input:nth-of-type(4){
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.content input[type=checkbox]{
+  width: 20px;
+  height: 20px;
+  margin-right: 7px;
+  transform: translateY(5px);
+}
+.content label{
+  margin-left: 10px;
+  color: rgba(0,0,0,0.6);
+ /*  font-size: 14px; */
+}
+.member-info{
+  height: 550px;
+}
+.member-info h2{
+  margin: 30px 0 50px 0;
+  color: #e87400;
+}
+.member-info input:nth-of-type(2){
+  border-top: none;
+  border-radius: 0;
+}
+.member-info input:nth-of-type(3){
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 10px;
+}
+.member-info label{
+  margin-bottom: 30px;
+}
+.member-info a{
+  display: block;
+  width: 400px;
+  height: 60px;
+  background-color: #a5adB8;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 60px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  transition: 0.35s;
+  margin-top: 70px;
+}
+.member-info a:hover{background-color: #920783;}
